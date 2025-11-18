@@ -1,0 +1,6 @@
+@Makand_HostAddress = http://localhost:5124
+
+GET {{Makand_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
